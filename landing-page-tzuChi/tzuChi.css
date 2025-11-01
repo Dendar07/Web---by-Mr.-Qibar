@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: white;
+}
+
+/* HEADER */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo {
+  width: 80px;
+}
+
+h1 {
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  background: url('https://tzuchi.sch.id/wp-content/uploads/2023/08/school.jpg') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  color: white;
+  text-align: right;
+  padding-right: 50px;
+}
+
+.hero-text {
+  background: rgba(0,0,0,0.4);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+/* ABOUT */
+.about {
+  background: #d6dfda;
+  padding: 60px 30px;
+}
+
+.about .content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.about img {
+  width: 350px;
+  border-radius: 10px;
+}
+
+.about .text {
+  max-width: 450px;
+}
+
+.btn {
+  display: inline-block;
+  background: #2c463b;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+/* ACADEMICS */
+.academics {
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.cards article {
+  width: 250px;
+  background: #f3f6f4;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.cards img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* INFO SECTION */
+.info {
+  background: white;
+  padding: 50px 20px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  text-align: center;
+}
+
+.stats h3 {
+  color: #2c463b;
+  font-size: 28px;
+  margin: 0;
+}
+
+/* FOOTER */
+footer {
+  background: #2c463b;
+  color: white;
+  padding: 30px 40px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.left {
+  max-width: 250px;
+}

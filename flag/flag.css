@@ -1,0 +1,130 @@
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: #f1f1f1;
+  padding: 20px;
+}
+
+.bendera {
+  width: 400px;
+  height: 250px;
+  border: 2px solid black;
+  position: relative;
+}
+
+.georgia {
+  background: white;
+}
+
+/* salib besar */
+.georgia::before, .georgia::after {
+  content: "";
+  position: absolute;
+  background: red;
+}
+.georgia::before {
+  width: 100%;
+  height: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.georgia::after {
+  width: 40px;
+  height: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* salib kecil di 4 pojok */
+.cross.small {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+}
+.cross.small::before, .cross.small::after {
+  content: "";
+  position: absolute;
+  background: red;
+}
+.cross.small::before {
+  width: 100%;
+  height: 8px;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+}
+.cross.small::after {
+  width: 8px;
+  height: 100%;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.top-left { top: 25px; left: 25px; }
+.top-right { top: 25px; right: 25px; }
+.bottom-left { bottom: 25px; left: 25px; }
+.bottom-right { bottom: 25px; right: 25px; }
+
+.indonesia {
+  background: linear-gradient(red 50%, white 50%);
+}
+
+.malaysia {
+  background: white;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* bagian biru di kiri atas */
+.biru {
+  background: darkblue;
+  width: 50%;
+  height: 50%;
+  position: relative;
+}
+
+/* bulan */
+.bulan {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: yellow;
+  position: absolute;
+  top: 40px;
+  left: 30px;
+}
+.bulan::after {
+  content: "";
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: darkblue;
+  position: absolute;
+  top: 0;
+  left: 10px;
+}
+
+.bintang {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: yellow;
+  top: 60px;
+  left: 80px;
+  box-shadow: 0 0 0 5px yellow;
+  border-radius: 50%;
+}
+
+.garis {
+  flex: 1;
+  background: repeating-linear-gradient(
+    to bottom,
+    red 0,
+    red 20px,
+    white 20px,
+    white 40px
+  );
+}
